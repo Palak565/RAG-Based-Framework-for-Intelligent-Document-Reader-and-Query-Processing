@@ -1,4 +1,4 @@
-# RAG Based Framework for Intelligent Document Reader and Query Processing
+# RAG Based Framework for Intelligent Document Reader and Query Processing 
 
 PDF / Word (.docx) / .txt / .md / .csv -> split -> Ollama embeddings -> Chroma -> top-5 chunks -> Ollama LLM answer with [n] citations.
 
